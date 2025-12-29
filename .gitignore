@@ -18,3 +18,5 @@ data/
 rag_storage/
 results/
 *.ipynb_checkpoints
+
+.env
