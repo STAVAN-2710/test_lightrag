@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data files
+*.jsonl
+*.parquet
+data/
+
+# LightRAG storage and results
+rag_storage/
+results/
+*.ipynb_checkpoints
