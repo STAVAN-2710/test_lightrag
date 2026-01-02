@@ -19,4 +19,18 @@ rag_storage/
 results/
 *.ipynb_checkpoints
 
+# Environment variables
 .env
+
+# ChromaDB databases
+*.sqlite3
+chroma_db/
+naive_rag/chroma_db/
+
+# FlashRank model cache
+flashrank_cache/
+naive_rag/flashrank_cache/
+
+# macOS files
+.DS_Store
+**/.DS_Store
